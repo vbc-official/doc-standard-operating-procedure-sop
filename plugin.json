@@ -1,0 +1,17 @@
+{
+  "name": "doc-standard-operating-procedure-sop",
+  "displayName": "Writing Unambiguous, Auditable Standard Operating Procedures (SOPs) (Viết quy trình vận hành chuẩn (SOP) rõ ràng, dễ kiểm toán)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-standard-operating-procedure-sop",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Unambiguous, Auditable Standard Operating Procedures (SOPs) | Viết quy trình vận hành chuẩn (SOP) rõ ràng, dễ kiểm toán - Xây dựng quy trình vận hành chuẩn SOP minh bạch",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-standard-operating-procedure-sop (Viết quy trình vận hành chuẩn (SOP) rõ ràng, dễ kiểm toán) to my current task",
+    "Validate inputs and checklist for doc-standard-operating-procedure-sop"
+  ]
+}
